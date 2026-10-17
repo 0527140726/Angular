@@ -1,0 +1,24 @@
+<p>כניסה להתקנת תוכנות לימודיות על המחשב</p>
+<div>
+  <label for="idNumber">מספר תעודת זהות:</label>
+  <input 
+    type="text" 
+    id="idNumber" 
+    placeholder="הכנס מספר תעודת זהות" 
+    maxlength="9" 
+    pattern="[0-9]*">
+</div>
+
+<div>
+  <!-- הפעלת פונקציה בעת שינוי מצב תיבת הסימון -->
+  <input 
+    type="checkbox" 
+    id="termsApproval" 
+    name="termsApproval"
+    (change)="onCheckboxChange($event)">
+  <label for="termsApproval">האם קראת ואישרת את התקנון</label>
+</div>
+
+<div>
+  <button type="submit" [disabled]="!isTermsChecked">היכנס</button>
+</div>
